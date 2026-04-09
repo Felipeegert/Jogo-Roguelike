@@ -1,0 +1,11 @@
+Dia 1:
+
+Voce preparou o seu acampamento no inicio do dia e se afastou indo em direcao ao portal, restam 
+poucos minutos ate a chegada do primeiro cavaleiro, voce olha a paisagem e sente uma sensacao fria,
+dia nublado e chuvoso numa floresta silenciosa.
+Um grande barulho sai do portal, e o sinal de que o cavaleiro esta vindo, agora voce deve escolher
+o que fazer.
+
+Lembrete: Voce pode lutar ou descansar no acampamento, se escolher descansar, voce ira receber
+todos seus pontos de vida de volta e nao ira lutar com o cavaleiro do dia, porem, tambem nao ira
+receber sua essencia.
